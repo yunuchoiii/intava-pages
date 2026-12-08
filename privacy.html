@@ -27,13 +27,14 @@
 <body>
 
 <h1>인타바 개인정보 처리방침</h1>
-<p class="updated">최종 수정일: 2026년 12월 4일</p>
+<p class="updated">최종 수정일: 2026년 12월 8일</p>
 <p class="lead">인타바는 로그인하지 않으면 개인정보를 수집하지 않습니다. 로그인은 선택입니다.</p>
 
 <h2>수집하는 정보</h2>
 <p>로그인하지 않으면 개인정보를 수집하지 않습니다. 이름·전화번호·위치·연락처는 로그인 여부와 관계없이 요구하지 않습니다.</p>
 <p>설정에서 Apple 또는 Google로 로그인한 경우에만, 기기 사이에 루틴과 기록을 맞추기 위해 아래 「로그인과 클라우드 동기화」의 정보를 서버에 둡니다.</p>
 <p>그와 별개로, 몇 명이 앱을 쓰는지 알기 위해 누가 보냈는지 알 수 없는 사용 통계를 하루 한 번 보냅니다(아래 「사용 통계」).</p>
+<p>Plus를 구매하면 구매를 확인하고 복원하기 위해 아래 「Plus 구매」의 정보를 결제 관리 서비스 RevenueCat이 처리합니다. 이름이나 이메일은 넘기지 않습니다.</p>
 
 <h2>앱이 저장하는 것</h2>
 <p>다음은 사용자의 기기 안에 저장됩니다. 로그인하지 않으면 기기 밖으로 나가지 않습니다.</p>
@@ -41,6 +42,7 @@
   <li>사용자가 만든 루틴과 타이머 (이름, 종목, 시간, 세트·라운드)</li>
   <li>운동 기록 (언제 무엇을 얼마나 했는지)</li>
   <li>앱 설정 (소리, 진동, 알림, 볼륨, 화면 켜둠, 정렬 기준, 잠금화면 타이머, 건강 앱 기록)</li>
+  <li>Plus를 쓰면: 무게·횟수 기록과 목표, 무게 단위, 종목 연결, 입력한 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
 </ul>
 
 <h2>데이터의 수명</h2>
@@ -60,6 +62,7 @@
 <ul>
   <li>계정 정보: Apple·Google이 알려 주는 계정 식별자와 이메일 주소(Apple의 「이메일 가리기」를 고르면 Apple이 만든 대리 주소)</li>
   <li>동기화 데이터: 루틴과 타이머, 운동 기록, 기기 사이에 따라가는 설정(소리, 진동, 카운트다운 소리, 음악 줄이기, 정렬 기준)</li>
+  <li>Plus를 쓰면 함께 동기화: 무게·횟수 기록과 목표, 무게 단위, 종목 연결, 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
   <li>보내지 않는 것: 건강 앱 데이터, 진행 중인 운동, 기기마다 다른 설정(알림, 건강 앱 기록, 잠금화면 타이머, 볼륨, 화면 켜둠, 사용 통계)</li>
 </ul>
 
@@ -67,6 +70,11 @@
 <p>서버는 Supabase(미국 회사)가 운영하며, 데이터는 호주(시드니) 지역 서버에 저장됩니다. 로그인할 때와 이후 동기화할 때마다 인터넷으로 전송되고, 전송 구간은 암호화됩니다.</p>
 <p>서버의 데이터는 계정을 삭제할 때까지 보관합니다. 설정 → 계정 → 계정 삭제를 누르면 계정과 서버의 데이터가 바로 지워지며 되돌릴 수 없습니다. 이 기기에 있는 루틴과 기록은 지워지지 않습니다.</p>
 <p>로그아웃하면 아직 올라가지 않은 변경을 먼저 올린 뒤 이 기기의 루틴과 기록을 지웁니다. 계정에 저장된 데이터는 다시 로그인하면 돌아옵니다.</p>
+
+<h2>Plus 구매</h2>
+<p>Plus의 월간·연간 구독과 평생 이용권은 Apple 인앱 결제로 처리됩니다. 결제 수단과 카드 정보는 Apple만 다루며 인타바는 받지 않습니다.</p>
+<p>구매를 확인하고 다른 기기에서 복원하기 위해 RevenueCat(미국 회사, 결제 관리 서비스)을 씁니다. RevenueCat이 만든 익명 ID, 구매 내역(상품, 구매·갱신·만료 시각, Apple 영수증), 앱 버전·기기 종류·언어 같은 기본 정보가 RevenueCat으로 전송되어 보관됩니다. 로그인 계정과 잇지 않으며 이름·이메일은 보내지 않습니다.</p>
+<p>구독 갱신·해지·환불은 Apple이 처리합니다. 해지는 설정 › Apple 계정 › 구독에서, 환불 요청은 reportaproblem.apple.com에서 할 수 있습니다. 구독이 끝나도 무게·횟수 기록과 신체 정보는 지우지 않고 보이지 않게만 두며, 다시 구독하면 그대로 돌아옵니다.</p>
 
 <h2>알림 권한</h2>
 <p>운동 중 구간이 바뀌는 시각을 알리기 위해 기기의 알림 권한을 사용합니다. 알림은 전부 기기 안에서 예약되며(로컬 알림), 원격 푸시 서버를 거치지 않습니다. 권한을 허용하지 않아도 앱은 정상 동작합니다.</p>
@@ -90,7 +98,7 @@
 
 <h2>제3자 제공</h2>
 <p>개인정보를 판매하거나 광고에 쓰지 않습니다.</p>
-<p>로그인하면 Apple 또는 Google이 로그인 확인을 처리하고, 동기화 데이터는 Supabase(서버 제공 업체)에 저장됩니다. 이 두 경우 말고는 제3자에게 개인정보를 제공하지 않습니다.</p>
+<p>로그인하면 Apple 또는 Google이 로그인 확인을 처리하고, 동기화 데이터는 Supabase(서버 제공 업체)에 저장됩니다. Plus를 구매하면 Apple이 결제를, RevenueCat이 구매 확인을 처리합니다. 이 경우들 말고는 제3자에게 개인정보를 제공하지 않습니다.</p>
 
 <h2>아동</h2>
 <p>만 14세 미만 아동은 보호자의 동의 없이 로그인 기능을 쓰지 마세요. 로그인하지 않으면 아동의 개인정보도 수집하지 않습니다.</p>
@@ -104,13 +112,14 @@
 <hr>
 
 <h1>intava Privacy Policy</h1>
-<p class="updated">Last updated: December 4, 2026</p>
+<p class="updated">Last updated: December 8, 2026</p>
 <p class="lead">intava does not collect personal information unless you sign in. Signing in is optional.</p>
 
 <h2>What we collect</h2>
 <p>If you don't sign in, we collect no personal information. The app never asks for your name, phone number, location, or contacts, whether or not you sign in.</p>
 <p>Only if you sign in with Apple or Google in Settings, the information under "Sign-in and cloud sync" below is kept on a server so your routines and records stay in sync across devices.</p>
 <p>Separately, to know how many people use the app, it sends anonymous usage stats once a day that cannot be traced back to anyone (see "Usage stats" below).</p>
+<p>If you buy Plus, the information under "Plus purchases" below is handled by RevenueCat, a purchase management service, to verify and restore your purchase. Your name and email are not passed on.</p>
 
 <h2>What the app stores</h2>
 <p>The following is stored on your device. If you don't sign in, it never leaves your device:</p>
@@ -118,6 +127,7 @@
   <li>Routines and timers you create (names, exercises, durations, sets and rounds)</li>
   <li>Your workout log (when you trained and for how long)</li>
   <li>App settings (sound, vibration, notifications, volume, keep-awake, sort order, lock screen timer, Health logging)</li>
+  <li>With Plus: weight and rep records and targets, weight unit, exercise links, and the body info you enter (height, birth year, sex, weight by date)</li>
 </ul>
 
 <h2>How long it lives</h2>
@@ -137,6 +147,7 @@
 <ul>
   <li>Account information: the account identifier and email address provided by Apple or Google (if you choose Apple's "Hide My Email", the relay address Apple creates)</li>
   <li>Synced data: routines and timers, your workout log, and the settings that follow you across devices (sound, vibration, countdown beeps, music ducking, sort order)</li>
+  <li>Also synced with Plus: weight and rep records and targets, weight unit, exercise links, and body info (height, birth year, sex, weight by date)</li>
   <li>Not sent: Health data, a workout in progress, and per-device settings (notifications, Health logging, lock screen timer, volume, keep-awake, usage stats)</li>
 </ul>
 
@@ -144,6 +155,11 @@
 <p>The server is operated by Supabase (a US company), and the data is stored on servers in Australia (Sydney). It is sent over the internet when you sign in and each time the app syncs, and the connection is encrypted.</p>
 <p>Server data is kept until you delete your account. Settings &gt; Account &gt; Delete Account deletes your account and its server data right away, and this can't be undone. Routines and records on this device are not deleted.</p>
 <p>When you sign out, any unsynced changes are uploaded first, then routines and records are removed from this device. Data saved in your account comes back when you sign in again.</p>
+
+<h2>Plus purchases</h2>
+<p>Plus monthly and yearly subscriptions and the lifetime purchase go through Apple In-App Purchase. Only Apple handles your payment method and card details; intava never receives them.</p>
+<p>To verify purchases and restore them on other devices, we use RevenueCat (a US company that manages purchases). An anonymous ID created by RevenueCat, your purchase history (product, purchase, renewal and expiry times, Apple receipt), and basic information such as app version, device type and language are sent to and stored by RevenueCat. It is not linked to your sign-in account, and no name or email is sent.</p>
+<p>Apple handles renewals, cancellations and refunds. Cancel in Settings › Apple Account › Subscriptions, and request refunds at reportaproblem.apple.com. When a subscription ends, your weight and rep records and body info are hidden, not deleted, and come back if you subscribe again.</p>
 
 <h2>Notifications</h2>
 <p>The app uses your device's notification permission to tell you when an interval changes. All notifications are scheduled locally on the device and never pass through a remote push server. The app works normally if you decline the permission.</p>
@@ -167,7 +183,7 @@
 
 <h2>Third parties</h2>
 <p>We don't sell personal information or use it for advertising.</p>
-<p>If you sign in, Apple or Google handles the sign-in check, and synced data is stored with Supabase (our server provider). Apart from these two cases, no personal information is shared with third parties.</p>
+<p>If you sign in, Apple or Google handles the sign-in check, and synced data is stored with Supabase (our server provider). If you buy Plus, Apple handles the payment and RevenueCat verifies the purchase. Apart from these cases, no personal information is shared with third parties.</p>
 
 <h2>Children</h2>
 <p>Children under 14 should not use sign-in without a parent's consent. If you don't sign in, no personal information is collected from children either.</p>
