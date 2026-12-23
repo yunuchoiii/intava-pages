@@ -27,7 +27,7 @@
 <body>
 
 <h1>인타바 개인정보 처리방침</h1>
-<p class="updated">최종 수정일: 2026년 12월 13일</p>
+<p class="updated">최종 수정일: 2026년 12월 23일</p>
 <p class="lead">인타바는 로그인하지 않으면 개인정보를 수집하지 않습니다. 로그인은 선택입니다. 앱 안에서 문의를 보내면, 보내 주신 내용만 받습니다.</p>
 
 <h2>수집하는 정보</h2>
@@ -40,10 +40,10 @@
 <h2>앱이 저장하는 것</h2>
 <p>다음은 사용자의 기기 안에 저장됩니다. 로그인하지 않으면 기기 밖으로 나가지 않습니다.</p>
 <ul>
-  <li>사용자가 만든 루틴과 타이머 (이름, 종목, 시간, 세트·라운드)</li>
+  <li>사용자가 만든 루틴과 타이머 (이름, 종목, 시간, 세트·라운드, 라이브러리 종목과의 연결)</li>
   <li>운동 기록 (언제 무엇을 얼마나 했는지)</li>
   <li>앱 설정 (소리, 진동, 알림, 볼륨, 화면 켜둠, 정렬 기준, 잠금화면 타이머, 건강 앱 기록)</li>
-  <li>Plus를 쓰면: 무게·횟수 기록과 목표, 무게 단위, 종목 연결, 입력한 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
+  <li>Plus를 쓰면: 무게·횟수 기록과 목표, 무게 단위, 입력한 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
 </ul>
 
 <h2>데이터의 수명</h2>
@@ -54,16 +54,17 @@
 <p>「사용 통계」를 보낼 때, 로그인한 경우 동기화할 때, 그리고 문의를 보낼 때 인터넷에 연결합니다. 그 밖의 기능은 모두 기기 안에서 동작하며, 광고·추적 기술은 사용하지 않습니다.</p>
 
 <h2>사용 통계</h2>
-<p>앱을 연 날과 운동을 끝낸 날 하루 한 번씩, 그리고 처음 쓸 때 거친 단계마다 한 번씩 다음 값만 보냅니다: 그날 날짜, 종류(열었음, 운동했음, 처음 쓸 때 거친 단계 — 처음 열기 · 안내 끝 · 첫 운동 시작 · 첫 운동 완료 · 다음 날 · 7일째 다시 열기), 앱 버전, 기기 종류(iOS·안드로이드), 앱 언어.</p>
+<p>앱을 연 날과 운동을 끝낸 날 하루 한 번씩, 앱을 연 주와 운동한 주마다 한 번씩, 그리고 처음 쓸 때 거친 단계마다 한 번씩 다음 값만 보냅니다: 그날 날짜, 종류(열었음, 운동했음, 처음 쓸 때 거친 단계 — 처음 열기 · 안내 끝 · 첫 운동 시작 · 첫 운동 완료 · 다음 날 · 7일째 다시 열기 · 둘째 주에 운동), 앱 버전, 기기 종류(iOS·안드로이드), 앱 언어, 그리고 새로 설치한 기기라면 처음 앱을 연 날짜.</p>
+<p>그와 함께, Plus 결제 화면을 연 횟수와 구매 · 복원을 시도한 횟수(결과, 그리고 결제 화면에 어디서 들어왔는지), 앱 오류가 난 횟수(오류 종류 이름만)를 하루치로 모아 보냅니다. 결제 정보 · 오류 내용 · 화면 기록은 보내지 않습니다.</p>
 <p>설치 ID·기기 ID·계정 같은 식별자는 만들지도 보내지도 않으며, 접속 IP도 저장하지 않습니다. 그래서 보낸 값으로 누가 보냈는지 알 수 없습니다. 루틴·운동 기록·건강 데이터는 보내지 않습니다.</p>
-<p>이 값은 하루 사용자 수와, 새로 설치한 분들이 어느 단계까지 쓰는지 세는 데만 쓰이며, Supabase(서버 제공 업체)에 저장됩니다. 설정의 「사용 통계 보내기」를 끄면 보내지 않습니다.</p>
+<p>이 값은 사용자 수, 새로 설치한 분들이 어느 단계까지 쓰고 다시 오는지, 결제 화면이 제대로 동작하는지, 오류가 늘었는지 세는 데만 쓰이며, Supabase(서버 제공 업체)에 저장됩니다. 설정의 「사용 통계 보내기」를 끄면 보내지 않습니다.</p>
 
 <h2>로그인과 클라우드 동기화</h2>
 <p>설정에서 Apple 또는 Google로 로그인하면, 다른 기기에서도 같은 루틴과 기록을 쓰도록 다음을 서버에 둡니다. 로그인은 선택이며, 로그인하지 않아도 모든 기능을 쓸 수 있습니다.</p>
 <ul>
   <li>계정 정보: Apple·Google이 알려 주는 계정 식별자와 이메일 주소(Apple의 「이메일 가리기」를 고르면 Apple이 만든 대리 주소)</li>
-  <li>동기화 데이터: 루틴과 타이머, 운동 기록, 기기 사이에 따라가는 설정(소리, 진동, 카운트다운 소리, 음악 줄이기, 정렬 기준)</li>
-  <li>Plus를 쓰면 함께 동기화: 무게·횟수 기록과 목표, 무게 단위, 종목 연결, 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
+  <li>동기화 데이터: 루틴과 타이머(라이브러리 종목과의 연결 포함), 운동 기록, 기기 사이에 따라가는 설정(소리, 진동, 카운트다운 소리, 음악 줄이기, 정렬 기준)</li>
+  <li>Plus를 쓰면 함께 동기화: 무게·횟수 기록과 목표, 무게 단위, 신체 정보(키, 출생연도, 성별, 날짜별 체중)</li>
   <li>보내지 않는 것: 건강 앱 데이터, 진행 중인 운동, 기기마다 다른 설정(알림, 건강 앱 기록, 잠금화면 타이머, 볼륨, 화면 켜둠, 사용 통계)</li>
 </ul>
 
@@ -104,10 +105,10 @@
   <li>답장 받을 이메일 주소(적은 경우에만. 로그인했다면 계정 이메일이 미리 채워지며 지울 수 있습니다)</li>
   <li>붙인 화면 캡처(고른 경우에만, 3장까지)</li>
   <li>기기 정보(「기기 정보 함께 보내기」를 켠 경우에만): 기종, 운영체제 버전, 앱 버전, 앱 언어</li>
-  <li>「내 문의」에서 보낸 문의를 다시 보기 위해 문의를 처음 보낼 때 만드는 무작위 번호. 로그인했다면 계정과 잇습니다. 이 번호는 문의에만 쓰이고 사용 통계와 잇지 않습니다.</li>
+  <li>설정 → 문의하기에서 보낸 문의를 다시 보기 위해 문의를 처음 보낼 때 만드는 무작위 번호. 로그인했다면 계정과 잇습니다. 이 번호는 문의에만 쓰이고 사용 통계와 잇지 않습니다.</li>
 </ul>
 <p>루틴·운동 기록·건강 데이터는 문의에 함께 보내지 않습니다. 받은 문의는 답하고 앱을 고치는 데만 쓰며, Supabase(서버 제공 업체)에 저장됩니다. 화면 캡처는 개발자만 볼 수 있는 비공개 공간에 둡니다.</p>
-<p>문의는 처리를 마친 뒤 1년이 지나면 지웁니다. 그 전에 지우고 싶으면 문의하기나 아래 주소로 알려 주세요. 바로 지웁니다.</p>
+<p>문의는 처리를 마친 뒤 1년이 지나면 지웁니다. 그 전에도 설정 → 문의하기에서 보낸 문의를 열어 직접 삭제할 수 있고, 삭제하면 문의와 화면 캡처가 서버에서 바로 지워집니다. 앱에서 지울 수 없으면 아래 주소로 알려 주세요.</p>
 
 <h2>제3자 제공</h2>
 <p>개인정보를 판매하거나 광고에 쓰지 않습니다.</p>
@@ -125,7 +126,7 @@
 <hr>
 
 <h1>intava Privacy Policy</h1>
-<p class="updated">Last updated: December 13, 2026</p>
+<p class="updated">Last updated: December 23, 2026</p>
 <p class="lead">intava does not collect personal information unless you sign in. Signing in is optional. If you send us a message from inside the app, we receive only what you send.</p>
 
 <h2>What we collect</h2>
@@ -138,10 +139,10 @@
 <h2>What the app stores</h2>
 <p>The following is stored on your device. If you don't sign in, it never leaves your device:</p>
 <ul>
-  <li>Routines and timers you create (names, exercises, durations, sets and rounds)</li>
+  <li>Routines and timers you create (names, exercises, durations, sets and rounds, links to library exercises)</li>
   <li>Your workout log (when you trained and for how long)</li>
   <li>App settings (sound, vibration, notifications, volume, keep-awake, sort order, lock screen timer, Health logging)</li>
-  <li>With Plus: weight and rep records and targets, weight unit, exercise links, and the body info you enter (height, birth year, sex, weight by date)</li>
+  <li>With Plus: weight and rep records and targets, weight unit, and the body info you enter (height, birth year, sex, weight by date)</li>
 </ul>
 
 <h2>How long it lives</h2>
@@ -152,16 +153,17 @@
 <p>The app connects to the internet to send the usage stats described below, to sync if you've signed in, and to send a message when you contact us. Everything else runs on your device, and no advertising or tracking technology is used.</p>
 
 <h2>Usage stats</h2>
-<p>Once on each day you open the app, once on each day you finish a workout, and once for each first-use step, it sends only these values: the date, the kind (an open, a workout, or a first-use step — first open, finished the intro, first workout started, first workout finished, opened again the next day, opened again on day 7), the app version, the platform (iOS or Android), and the app language.</p>
+<p>Once on each day you open the app, once on each day you finish a workout, once in each week you open the app or work out, and once for each first-use step, it sends only these values: the date, the kind (an open, a workout, or a first-use step — first open, finished the intro, first workout started, first workout finished, opened again the next day, opened again on day 7, worked out in the second week), the app version, the platform (iOS or Android), the app language, and, on a new install, the date the app was first opened.</p>
+<p>It also sends, gathered by day, how many times the Plus purchase screen was opened and purchases or restores were tried (with the result and where the purchase screen was opened from), and how many app errors occurred (the error type name only). No payment details, error contents, or screen recordings are sent.</p>
 <p>No identifier is created or sent — no install ID, device ID, or account — and connection IP addresses are not stored. The values cannot be used to tell who sent them. Routines, workout logs, and health data are never sent.</p>
-<p>These values are used only to count daily users and how far new installs get through first use, and are stored with Supabase (our server provider). Turn off "Send usage stats" in Settings to stop sending them.</p>
+<p>These values are used only to count users, how far new installs get and whether they come back, whether the purchase screen works properly, and whether errors are increasing, and are stored with Supabase (our server provider). Turn off "Send usage stats" in Settings to stop sending them.</p>
 
 <h2>Sign-in and cloud sync</h2>
 <p>If you sign in with Apple or Google in Settings, the following is kept on a server so you can use the same routines and records on your other devices. Signing in is optional, and every feature works without it.</p>
 <ul>
   <li>Account information: the account identifier and email address provided by Apple or Google (if you choose Apple's "Hide My Email", the relay address Apple creates)</li>
-  <li>Synced data: routines and timers, your workout log, and the settings that follow you across devices (sound, vibration, countdown beeps, music ducking, sort order)</li>
-  <li>Also synced with Plus: weight and rep records and targets, weight unit, exercise links, and body info (height, birth year, sex, weight by date)</li>
+  <li>Synced data: routines and timers (including links to library exercises), your workout log, and the settings that follow you across devices (sound, vibration, countdown beeps, music ducking, sort order)</li>
+  <li>Also synced with Plus: weight and rep records and targets, weight unit, and body info (height, birth year, sex, weight by date)</li>
   <li>Not sent: Health data, a workout in progress, and per-device settings (notifications, Health logging, lock screen timer, volume, keep-awake, usage stats)</li>
 </ul>
 
@@ -202,10 +204,10 @@
   <li>The email address for our reply (only if you enter one; if you're signed in, your account email is filled in and you can remove it)</li>
   <li>Screenshots you attach (only if you choose them, up to 3)</li>
   <li>Device info (only if "Include device info" is on): device model, OS version, app version and app language</li>
-  <li>A random number created the first time you send a message, so you can see your messages again in "My messages". If you're signed in, it is linked to your account. It is used only for messages and is never linked to usage stats.</li>
+  <li>A random number created the first time you send a message, so you can see your messages again in Settings → Contact Us. If you're signed in, it is linked to your account. It is used only for messages and is never linked to usage stats.</li>
 </ul>
 <p>Your routines, workout log and Health data are never sent with a message. We use messages only to reply and to improve the app, and they are stored with Supabase, our server provider. Screenshots are kept in a private space only the developer can see.</p>
-<p>Messages are deleted one year after we finish handling them. If you'd like one deleted sooner, tell us through Contact Us or at the address below and we'll delete it right away.</p>
+<p>Messages are deleted one year after we finish handling them. You can also delete one yourself at any time: open it in Settings → Contact Us and tap Delete. The message and its screenshots are removed from the server right away. If you can't delete it in the app, tell us at the address below.</p>
 
 <h2>Third parties</h2>
 <p>We don't sell personal information or use it for advertising.</p>
