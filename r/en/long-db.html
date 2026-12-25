@@ -25,7 +25,7 @@ a{color:inherit}
 .photo{position:relative;height:clamp(300px,92vw,460px)}
 .photo img{display:block;width:100%;height:100%;object-fit:cover}
 .photo::after{content:"";position:absolute;inset:0 0 -1px;background:linear-gradient(rgba(23,23,28,0) 50%,rgba(23,23,28,.32) 62%,rgba(23,23,28,.66) 74%,rgba(23,23,28,.88) 85%,rgba(23,23,28,.97) 93%,var(--bg))}
-main{position:relative;max-width:560px;margin:-92px auto 0;padding:0 max(16px,env(safe-area-inset-right)) calc(168px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+main{position:relative;max-width:560px;margin:-92px auto 0;padding:0 max(16px,env(safe-area-inset-right)) calc(109px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .brand{display:block;width:92px}
 .brand img{display:block;width:100%;height:auto}
 h1{margin-top:12px;font-size:28px;line-height:1.3;letter-spacing:-.02em;text-wrap:balance}
@@ -33,8 +33,7 @@ h1{margin-top:12px;font-size:28px;line-height:1.3;letter-spacing:-.02em;text-wra
 /* 화면 아래 고정 — 뒤 바탕은 앱 하단 버튼(EdgeFade BottomBar)처럼 위가 투명하다 */
 .cta{position:fixed;inset:auto 0 0;padding:32px max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:linear-gradient(rgba(23,23,28,0),var(--bg) 48px)}
 .cta div{display:grid;gap:8px;max-width:528px;margin:0 auto}
-.btn{display:block;padding:13px 20px;border-radius:999px;text-align:center;text-decoration:none;font-weight:700;background:var(--surface)}
-.btn.main{background:#F7F7F8;color:#17171C}
+.btn{display:block;padding:13px 20px;border-radius:999px;text-align:center;text-decoration:none;font-weight:700;background:#F7F7F8;color:#17171C}
 ol{list-style:none;margin-top:24px;padding:4px 18px;border-radius:24px;background:var(--surface)}
 li{padding:13px 0}
 li+li{border-top:1px solid var(--line)}
@@ -61,8 +60,9 @@ footer{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:20px;font-size:13px;c
 <footer><span>Photo <a href="https://unsplash.com/photos/0HlI76m4jxU">Alonso Reyes</a> / Unsplash</span><a href="../../">About Intava</a></footer>
 </main>
 <div class="cta"><div>
-<a class="btn main" data-k="share_page_store" href="https://apps.apple.com/app/id6799622371">Download on the App Store</a>
-<a class="btn" data-k="share_page_app" href="intava:///recommended?id=rt.long-db&amp;from=link">Open in app</a>
+<a class="btn" data-k="share_page_app" href="https://intava.github.io/open/?r=long-db&amp;l=en">Open in app</a>
 </div></div>
+<script>(function(){var k="sb_publishable_3zcaZLqCvnbpkGhU_hL_0g_oBQE_-d4";function c(kind){try{fetch("https://aburomnmrfifiencfmhf.supabase.co/rest/v1/rpc/usage_event",{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json',apikey:k,Authorization:'Bearer '+k},body:JSON.stringify({p_kind:kind,p_day:new Date().toISOString().slice(0,10),p_app_version:'web',p_platform:'web',p_locale:"en",p_cohort_day:null,p_source:"long_db",p_n:1})}).catch(function(){})}catch(e){}}
+if(location.hostname==='yunuchoiii.github.io'&&!navigator.webdriver){c('share_page');document.querySelectorAll('[data-k]').forEach(function(a){a.addEventListener('click',function(){c(a.dataset.k)})})}})()</script>
 </body>
 </html>
