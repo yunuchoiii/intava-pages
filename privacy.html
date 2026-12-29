@@ -27,7 +27,7 @@
 <body>
 
 <h1>인타바 개인정보 처리방침</h1>
-<p class="updated">최종 수정일: 2026년 12월 23일</p>
+<p class="updated">최종 수정일: 2026년 12월 27일</p>
 <p class="lead">인타바는 로그인하지 않으면 개인정보를 수집하지 않습니다. 로그인은 선택입니다. 앱 안에서 문의를 보내면, 보내 주신 내용만 받습니다.</p>
 
 <h2>수집하는 정보</h2>
@@ -55,7 +55,7 @@
 
 <h2>사용 통계</h2>
 <p>앱을 연 날과 운동을 끝낸 날 하루 한 번씩, 앱을 연 주와 운동한 주마다 한 번씩, 그리고 처음 쓸 때 거친 단계마다 한 번씩 다음 값만 보냅니다: 그날 날짜, 종류(열었음, 운동했음, 처음 쓸 때 거친 단계 — 처음 열기 · 안내 끝 · 첫 운동 시작 · 첫 운동 완료 · 다음 날 · 7일째 다시 열기 · 둘째 주에 운동), 앱 버전, 기기 종류(iOS·안드로이드), 앱 언어, 그리고 새로 설치한 기기라면 처음 앱을 연 날짜.</p>
-<p>그와 함께, Plus 결제 화면을 연 횟수와 구매 · 복원을 시도한 횟수(결과, 그리고 결제 화면에 어디서 들어왔는지), 앱 오류가 난 횟수(오류 종류 이름만)를 하루치로 모아 보냅니다. 결제 정보 · 오류 내용 · 화면 기록은 보내지 않습니다.</p>
+<p>그와 함께, Plus 결제 화면을 연 횟수와 구매 · 복원을 시도한 횟수(결과, 그리고 결제 화면에 어디서 들어왔는지), 앱 오류가 난 횟수(오류 종류 이름만)를 하루치로 모아 보냅니다. 추천 루틴을 공유한 횟수와 공유 링크로 앱을 연 횟수, 공유 링크의 웹 페이지를 열거나 버튼을 누른 횟수도 어떤 루틴인지와 함께 셉니다. 누가 누구에게 보냈는지는 알 수 없습니다. 결제 정보 · 오류 내용 · 화면 기록은 보내지 않습니다.</p>
 <p>설치 ID·기기 ID·계정 같은 식별자는 만들지도 보내지도 않으며, 접속 IP도 저장하지 않습니다. 그래서 보낸 값으로 누가 보냈는지 알 수 없습니다. 루틴·운동 기록·건강 데이터는 보내지 않습니다.</p>
 <p>이 값은 사용자 수, 새로 설치한 분들이 어느 단계까지 쓰고 다시 오는지, 결제 화면이 제대로 동작하는지, 오류가 늘었는지 세는 데만 쓰이며, Supabase(서버 제공 업체)에 저장됩니다. 설정의 「사용 통계 보내기」를 끄면 보내지 않습니다.</p>
 
@@ -83,12 +83,14 @@
 
 <h2>건강 앱 (HealthKit · 헬스 커넥트)</h2>
 <p>설정에서 「건강 앱에 운동 기록」을 켠 경우에만, 운동을 마칠 때 그 운동을 Apple 건강 앱에 기록합니다. 기록되는 것은 루틴에서 고른 운동 종류, 시작·끝 시각, 운동 시간이며, 운동 중 iOS가 추정한 활동 에너지(칼로리)가 함께 붙을 수 있습니다. 이 기록은 피트니스 앱에도 보입니다.</p>
-<p>인타바는 건강 앱의 데이터를 읽지 않습니다. 건강 앱에 쓴 기록은 Apple 건강 앱 안에만 있으며, 개발자를 포함한 누구에게도 전송되지 않고, 광고나 분석에 쓰이지 않습니다. 권한은 언제든 iOS 설정 → 건강 → 데이터 접근 및 기기에서 끌 수 있습니다.</p>
+<p>아이폰 앱은 Plus 구독 중일 때, 운동 기록에 심박수 추이를 보여 주려고 그 운동 시간대의 심박수만 건강 앱에서 읽습니다. 읽은 값은 이 기기 안에만 저장하고, 그 운동 기록을 지우면 함께 지웁니다. 그 밖의 건강 앱 데이터는 읽지 않습니다. 건강 앱에 쓴 기록은 Apple 건강 앱 안에만 있으며, 개발자를 포함한 누구에게도 전송되지 않고, 광고나 분석에 쓰이지 않습니다. 권한은 언제든 iOS 설정 → 건강 → 데이터 접근 및 기기에서 끌 수 있습니다.</p>
+<p>애플워치 앱은 운동 중 심박수와 활동 칼로리를 읽어 워치 화면에 보여 줍니다. 심박수는 운동 뒤 기록 화면에서 추이를 보여 주려고 이 기기 안에만 저장하고, 그 운동 기록을 지우면 함께 지웁니다. 활동 칼로리는 저장하지 않습니다. 읽은 값은 서버로 보내지 않으며, 광고나 분석에 쓰지 않습니다. 워치에서 시작한 운동은 「건강 앱에 운동 기록」을 켜고 워치의 건강 앱 권한을 허용한 경우에만 Apple 건강 앱에 기록되고, 그 운동의 심박수와 활동 칼로리도 건강 앱에 함께 남을 수 있습니다.</p>
 <p>안드로이드에서는 같은 설정이 「헬스 커넥트에 운동 기록」입니다. 켠 경우에만 운동을 마칠 때 운동 종류와 시작·끝 시각을 헬스 커넥트에 운동 기록 한 건으로 남기며, 삼성 헬스 같은 앱에서도 볼 수 있습니다. 인타바는 헬스 커넥트의 데이터를 읽지 않고, 쓴 기록은 기기 안의 헬스 커넥트에만 있으며 누구에게도 전송되지 않습니다. 권한은 언제든 설정 → 헬스 커넥트 → 앱 권한에서 끌 수 있습니다.</p>
 <p>잠금화면 타이머가 켜져 있으면, 화면이 꺼진 동안에도 타이머를 이어 가기 위해 운동 중 iOS 운동 세션을 사용합니다. 「건강 앱에 운동 기록」이 꺼져 있으면 그 세션은 건강 앱에 남기지 않고 버립니다.</p>
 
 <h2>잠금화면 · 다이내믹 아일랜드</h2>
-<p>운동 중 남은 시간과 지금 구간을 잠금화면과 다이내믹 아일랜드에 표시합니다. 이 표시는 기기 안에서만 만들어지고 갱신되며, 원격 푸시 서버를 거치지 않습니다.</p>
+<p>운동 중 남은 시간과 지금 구간을 잠금화면과 다이내믹 아일랜드에 표시합니다. 이 표시는 대부분 기기 안에서 만들어지고 갱신됩니다.</p>
+<p>앱이 화면에 떠 있지 않을 때는 iOS가 앱이 이 표시를 직접 띄우거나 바꾸지 못하게 합니다(애플워치에서 운동을 시작했을 때, 앱을 닫아 둔 채 운동할 때). 이때는 Apple의 푸시 서버(APNs)를 거쳐 띄우고 갱신합니다. 이를 위해 이 표시 전용 푸시 토큰(Apple이 기기에 발급한 무작위 값)과 표시할 내용(루틴·종목 이름, 구간, 남은 시간)이 인타바 서버(Supabase)를 거쳐 Apple로 전송됩니다. 서버는 이 값을 전달하는 데만 쓰고 저장하지 않으며, 계정이나 사용 통계와 잇지 않습니다. 설정 → 알림 · 화면에서 「다이내믹 아일랜드 · 잠금화면 타이머」를 끄면 보내지 않습니다.</p>
 
 <h2>공유 이미지</h2>
 <p>완료 화면의 「공유하기」는 그날의 운동 기록을 카드 이미지로 만들어 기기의 공유 시트로 넘깁니다. 「이미지 저장」을 고르면 사진 앱에 저장하기 위해 사진 추가 권한을 요청합니다.</p>
@@ -112,7 +114,7 @@
 
 <h2>제3자 제공</h2>
 <p>개인정보를 판매하거나 광고에 쓰지 않습니다.</p>
-<p>로그인하면 Apple 또는 Google이 로그인 확인을 처리하고, 동기화 데이터와 보내 주신 문의는 Supabase(서버 제공 업체)에 저장됩니다. Plus를 구매하면 Apple이 결제를, RevenueCat이 구매 확인을 처리합니다. 이 경우들 말고는 제3자에게 개인정보를 제공하지 않습니다.</p>
+<p>로그인하면 Apple 또는 Google이 로그인 확인을 처리하고, 동기화 데이터와 보내 주신 문의는 Supabase(서버 제공 업체)에 저장됩니다. Plus를 구매하면 Apple이 결제를, RevenueCat이 구매 확인을 처리합니다. 잠금화면 타이머를 앱 밖에서 띄울 때는 Apple의 푸시 서버가 표시 내용을 전달합니다. 이 경우들 말고는 제3자에게 개인정보를 제공하지 않습니다.</p>
 
 <h2>아동</h2>
 <p>만 14세 미만 아동은 보호자의 동의 없이 로그인 기능을 쓰지 마세요. 로그인하지 않으면 아동의 개인정보도 수집하지 않습니다.</p>
@@ -126,7 +128,7 @@
 <hr>
 
 <h1>intava Privacy Policy</h1>
-<p class="updated">Last updated: December 23, 2026</p>
+<p class="updated">Last updated: December 27, 2026</p>
 <p class="lead">intava does not collect personal information unless you sign in. Signing in is optional. If you send us a message from inside the app, we receive only what you send.</p>
 
 <h2>What we collect</h2>
@@ -154,7 +156,7 @@
 
 <h2>Usage stats</h2>
 <p>Once on each day you open the app, once on each day you finish a workout, once in each week you open the app or work out, and once for each first-use step, it sends only these values: the date, the kind (an open, a workout, or a first-use step — first open, finished the intro, first workout started, first workout finished, opened again the next day, opened again on day 7, worked out in the second week), the app version, the platform (iOS or Android), the app language, and, on a new install, the date the app was first opened.</p>
-<p>It also sends, gathered by day, how many times the Plus purchase screen was opened and purchases or restores were tried (with the result and where the purchase screen was opened from), and how many app errors occurred (the error type name only). No payment details, error contents, or screen recordings are sent.</p>
+<p>It also sends, gathered by day, how many times the Plus purchase screen was opened and purchases or restores were tried (with the result and where the purchase screen was opened from), and how many app errors occurred (the error type name only). We also count how many times a recommended routine was shared, how many times the app was opened from a shared link, and how many times the shared web page was opened or its buttons were tapped, along with which routine it was. We cannot tell who shared it or with whom. No payment details, error contents, or screen recordings are sent.</p>
 <p>No identifier is created or sent — no install ID, device ID, or account — and connection IP addresses are not stored. The values cannot be used to tell who sent them. Routines, workout logs, and health data are never sent.</p>
 <p>These values are used only to count users, how far new installs get and whether they come back, whether the purchase screen works properly, and whether errors are increasing, and are stored with Supabase (our server provider). Turn off "Send usage stats" in Settings to stop sending them.</p>
 
@@ -182,12 +184,14 @@
 
 <h2>Apple Health (HealthKit) · Health Connect</h2>
 <p>Only if you turn on “Log workouts to Health” in Settings, the app records each workout in Apple Health when it ends. What it writes is the workout type you chose for the routine, the start and end time, and the workout duration; active energy (calories) estimated by iOS during the workout may be attached. These workouts also appear in the Fitness app.</p>
-<p>Intava never reads data from Health. Workouts written to Health stay in Apple Health, are not sent to anyone (including the developer), and are not used for advertising or analytics. You can revoke access anytime in iOS Settings → Health → Data Access &amp; Devices.</p>
+<p>While you subscribe to Plus, the iPhone app reads only the heart rate recorded during a workout from Health, to show its trend in that workout record. The values are stored only on this device and are deleted when you delete that record. It reads no other data from Health. Workouts written to Health stay in Apple Health, are not sent to anyone (including the developer), and are not used for advertising or analytics. You can revoke access anytime in iOS Settings → Health → Data Access &amp; Devices.</p>
+<p>During a workout, the Apple Watch app reads your heart rate and active calories to show them on the watch. Heart rate is stored only on this device so the workout record can show how it changed, and is deleted when you delete that record. Active calories are not stored. Intava does not send these values to a server or use them for advertising or analytics. Workouts you start on the watch are recorded in Apple Health only if “Log workouts to Health” is on and you allow Health access on the watch, and their heart rate and active calories may be saved in Health with them.</p>
 <p>On Android the same setting is “Log workouts to Health Connect.” Only when it is on, Intava saves one exercise session (the workout type and start and end times) to Health Connect when you finish, which apps like Samsung Health can show. Intava never reads Health Connect data; what it writes stays in Health Connect on your device and is not sent to anyone. You can turn off the permission anytime in Settings → Health Connect → App permissions.</p>
 <p>When the lock screen timer is on, the app runs an iOS workout session during a workout so the timer keeps going while the screen is off. If “Log workouts to Health” is off, that session is discarded and nothing is saved to Health.</p>
 
 <h2>Lock Screen &amp; Dynamic Island</h2>
-<p>During a workout, the remaining time and current interval are shown on the Lock Screen and in the Dynamic Island. This is created and updated entirely on the device and never passes through a remote push server.</p>
+<p>During a workout, the remaining time and current interval are shown on the Lock Screen and in the Dynamic Island. This is mostly created and updated on the device.</p>
+<p>When the app isn't on screen, iOS doesn't let it start or change this display directly (when you start a workout from Apple Watch, or work out with the app closed). In that case it is started and updated through Apple's push server (APNs). To do this, a push token used only for this display (a random value Apple issues to the device) and the content to show (routine and exercise names, interval, remaining time) are sent to Apple through the Intava server (Supabase). The server only passes these along and does not store them, and they are not linked to your account or to usage stats. Turn off “Dynamic Island &amp; Lock Screen timer” in Settings → Notifications &amp; Display to stop sending them.</p>
 
 <h2>Share image</h2>
 <p>“Share” on the finish screen turns the day's workout into a card image and hands it to the system share sheet. If you choose “Save Image,” iOS asks for permission to add it to Photos.</p>
@@ -211,7 +215,7 @@
 
 <h2>Third parties</h2>
 <p>We don't sell personal information or use it for advertising.</p>
-<p>If you sign in, Apple or Google handles the sign-in check, and synced data and the messages you send us are stored with Supabase (our server provider). If you buy Plus, Apple handles the payment and RevenueCat verifies the purchase. Apart from these cases, no personal information is shared with third parties.</p>
+<p>If you sign in, Apple or Google handles the sign-in check, and synced data and the messages you send us are stored with Supabase (our server provider). If you buy Plus, Apple handles the payment and RevenueCat verifies the purchase. When the Lock Screen timer is started from outside the app, Apple's push server delivers what it shows. Apart from these cases, no personal information is shared with third parties.</p>
 
 <h2>Children</h2>
 <p>Children under 14 should not use sign-in without a parent's consent. If you don't sign in, no personal information is collected from children either.</p>
