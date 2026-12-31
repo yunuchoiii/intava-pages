@@ -54,7 +54,7 @@ li{padding:14px 0;border-top:1px solid var(--line)}</style>
 <div class="cta"><div>
 <a class="btn" id="open" data-k="share_page_app" href="https://intava.github.io/open/?l=zh">在 App 中打开</a>
 </div></div>
-<script>(function(){var T={"routine":"分享的循环","timer":"分享的计时器","bad":"无法读取链接","app":"Intava","minSec":"{{m}}分{{s}}秒","minZero":"{{m}}分0秒","min":"{{m}}分","sec":"{{s}}秒","sets1":"{{count}}组","setsN":"{{count}}组","blocks1":"{{count}}个动作","blocksN":"{{count}}个动作","total":"共 {{time}}","row":"运动{{work}} · 休息{{rest}} · {{sets}}","none":"无","open":"https://intava.github.io/open/?d=__D__&l=zh"},readShared=function readShared(s) {
+<script>(function(){var T={"routine":"分享的循环","timer":"分享的计时器","bad":"无法读取链接","app":"Intava","minSec":"{{m}}分{{s}}秒","minZero":"{{m}}分0秒","min":"{{m}}分","sec":"{{s}}秒","sets1":"{{count}}组","setsN":"{{count}}组","blocks1":"{{count}}个动作","blocksN":"{{count}}个动作","total":"共 {{time}}","row":"运动{{work}} · 休息{{rest}} · {{sets}}","none":"无","open":"https://intava.github.io/open/?__Q__&l=zh","store":"https://intava.github.io/open/?__Q__&l=zh"},readShared=function readShared(s) {
   try {
     if (typeof s !== 'string' || !s || s.length > 6000 || !/^[A-Za-z0-9_-]+$/.test(s) || s.length % 4 === 1) return null;
     var bin = atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4));
@@ -92,11 +92,16 @@ li{padding:14px 0;border-top:1px solid var(--line)}</style>
     return null;
   }
 };
-var d=new URLSearchParams(location.search).get('d')||'',p=readShared(d),$=function(i){return document.getElementById(i)};
+var q=new URLSearchParams(location.search),i=q.get('i')||'',d=q.get('d')||'',$=function(x){return document.getElementById(x)};
+if(!/^[A-Za-z0-9]{10}$/.test(i))i='';
+if(!/^[A-Za-z0-9_-]+$/.test(d))d='';
+var ref=i?'i='+i:d?'d='+d:'';
+if(/(?:^|[?&])o=1(?:&|$)/.test(location.search)){location.replace(T.store.replace(ref?'__Q__':'__Q__&',ref));return}
 function f(s,v){return s.replace(/[{][{]([a-z]+)[}][}]/g,function(_,k){return v[k]})}
 function n(k,c){return f(T[k+(c===1?'1':'N')],{count:c})}
 function long(s){var m=Math.floor(s/60),r=s%60;return m===0?f(T.sec,{s:s}):r===0?f(T.minZero,{m:m}):f(T.minSec,{m:m,s:r})}
 function short(s){var m=Math.floor(s/60),r=s%60;return s===0?'':m===0?f(T.sec,{s:r}):r===0?f(T.min,{m:m}):f(T.minSec,{m:m,s:r})}
+function show(p){
 if(!p){$('label').hidden=true;$('name').textContent=T.bad;return}
 document.title=p.name+' — '+T.app;
 $('label').textContent=p.timer?T.timer:T.routine;
@@ -104,9 +109,12 @@ $('name').textContent=p.name;
 var tot=f(T.total,{time:long(p.total)});
 $('meta').textContent=p.timer?tot:[n('blocks',p.blocks.length),n('sets',p.sets),tot].join(' · ');
 p.blocks.forEach(function(b){var li=document.createElement('li'),h=document.createElement('b'),s=document.createElement('span');h.textContent=b.name;s.textContent=f(T.row,{work:short(b.work),rest:short(b.rest)||T.none,sets:n('sets',b.sets)});li.appendChild(h);li.appendChild(s);$('list').appendChild(li)});
-$('open').href=T.open.replace('__D__',d);
+$('open').href=T.open.replace('__Q__',ref);
+}
+if(!i){show(readShared(d));return}
+fetch("https://aburomnmrfifiencfmhf.supabase.co/rest/v1/rpc/share_get",{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json',apikey:"sb_publishable_3zcaZLqCvnbpkGhU_hL_0g_oBQE_-d4",Authorization:'Bearer '+"sb_publishable_3zcaZLqCvnbpkGhU_hL_0g_oBQE_-d4"},body:JSON.stringify({p_id:i})}).then(function(r){return r.ok?r.json():null}).then(function(s){show(readShared(s))}).catch(function(){show(null)});
 })()</script>
 <script>(function(){var k="sb_publishable_3zcaZLqCvnbpkGhU_hL_0g_oBQE_-d4";function c(kind){try{fetch("https://aburomnmrfifiencfmhf.supabase.co/rest/v1/rpc/usage_event",{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json',apikey:k,Authorization:'Bearer '+k},body:JSON.stringify({p_kind:kind,p_day:new Date().toISOString().slice(0,10),p_app_version:'web',p_platform:'web',p_locale:"zh",p_cohort_day:null,p_source:"my",p_n:1})}).catch(function(){})}catch(e){}}
-if(location.hostname==='yunuchoiii.github.io'&&!navigator.webdriver){c('share_page');document.querySelectorAll('[data-k]').forEach(function(a){a.addEventListener('click',function(){c(a.dataset.k)})})}})()</script>
+if(location.hostname==="yunuchoiii.github.io"&&!navigator.webdriver&&!/(?:^|[?&])o=1(?:&|$)/.test(location.search)){c('share_page');document.querySelectorAll('[data-k]').forEach(function(a){a.addEventListener('click',function(){c(a.dataset.k)})})}})()</script>
 </body>
 </html>
